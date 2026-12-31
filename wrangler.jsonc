@@ -1,0 +1,16 @@
+{
+  // Cloudflare reads this file on every deploy.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "bracket-builder",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // The page shell has placeholders that only the worker can fill in.
+    "run_worker_first": ["/app"]
+  },
+  // No database_id on purpose: the first deploy creates the database and later deploys reuse it.
+  "d1_databases": [{ "binding": "DB", "database_name": "bracket-builder" }],
+  "observability": { "enabled": true }
+}

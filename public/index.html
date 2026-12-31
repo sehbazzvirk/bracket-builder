@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free bracket maker with group stage and playoffs | Bracket Builder</title>
+<meta name="description" content="Rank anything with friends. Build a tournament with groups and playoffs, import your items from Excel, share one link and forecast the winner. No login.">
+<meta property="og:title" content="Settle it with a bracket">
+<meta property="og:description" content="Groups, playoffs and forecasts for anything you want to rank with friends. No login.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b2a6b">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Bracket Builder","applicationCategory":"GameApplication","operatingSystem":"Any","description":"Tournament bracket maker with group stage, playoffs, Excel import and forecasts.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="module" src="/home.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="/"><img src="/icon.svg" alt="" width="26" height="26">Bracket Builder</a><nav><a href="/new">New tournament</a></nav></header>
+<main class="page home">
+  <div class="hero">
+    <div>
+      <h1>Settle it with a bracket</h1>
+      <p>Put snacks, films, songs or anything else through a group stage and playoffs with your friends. Share one link and everyone can enter results and forecast the winner. No login.</p>
+      <a class="btn primary" href="/new">Create a tournament</a>
+    </div>
+    <div class="demo"><h2>Try it: best pizza topping</h2><div id="demo"></div><p class="hint" id="demo-note">Tap the winners.</p></div>
+  </div>
+  <section id="mine" hidden><h2>Your tournaments</h2><p class="hint">Remembered on this device. The links keep working from anywhere.</p><ul></ul></section>
+  <section><h2>How it works</h2>
+    <ol><li>Import your items from an Excel or CSV file, or type them in.</li>
+      <li>Set the number of groups, how many items go in each, and who meets who in the playoffs.</li>
+      <li>Share the link, with a password if you want one.</li>
+      <li>Enter results as you go. The tables, tie-breakers and bracket update for everyone.</li></ol></section>
+  <section><h2>Two ways to run a group stage</h2>
+    <h3>Matchups</h3><p>Every item meets every other item in its group once. You pick the winner of each matchup, and the table adds up wins, losses and points. A group of 4 has 6 matchups, and a group of 5 has 10.</p>
+    <h3>Ranking</h3><p>Talk it over, agree on an order and enter it. This is much faster for big groups.</p></section>
+  <section><h2>Breaking ties</h2><p>Choose which rules apply and in what order:</p>
+    <ul><li><strong>Head-to-head</strong> compares only the matchups between the tied items.</li>
+      <li><strong>Most wins</strong> matters when draws are allowed.</li>
+      <li><strong>Strength of wins</strong> rewards beating items that did well themselves.</li>
+      <li><strong>Starting order</strong> favours the item listed higher at setup.</li>
+      <li><strong>Coin flip</strong> leaves it to luck.</li></ul>
+    <p>If items are still level, the players decide.</p></section>
+  <section><h2>Forecast the winner</h2><p>At any point, predict the rest of the tournament from where it stands: the order of every unfinished group and the winner of every playoff match. The page scores each forecast as results come in. The person who creates the tournament decides whether forecasts are public.</p></section>
+  <section><h2>Common questions</h2>
+    <h3>Do players need an account?</h3><p>No. Players open the link and type a name when they enter a result or save a forecast.</p>
+    <h3>How long does a tournament stay online?</h3><p>Finished tournaments stay at the same link so you can go back to them. Only the admin can delete one.</p>
+    <h3>What should the Excel file look like?</h3><p>One item per row. Columns for category, description and image link are optional. You can <a href="/catalogue-template.xlsx" download>download a template</a>.</p>
+    <h3>Can I skip the groups or the playoffs?</h3><p>Yes. Run only a knockout, only a group stage, or both.</p></section>
+</main>
+<footer class="foot">Tournament pages are unlisted. Only people with the link can find them.</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "bracket-builder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/local.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22.13" }
+}
